@@ -2,37 +2,6 @@
 <html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#172f39"><meta name="theme-color" content="#142b35"><title>GE Consulting — Configurateur climatisation</title>
 <style>
 :root{--ink:#172f39;--muted:#6d7b7d;--teal:#24866f;--cream:#f6f3ed;--line:#e6e3dc;--gold:#b59a68}*{box-sizing:border-box}body{margin:0;background:#f7f6f2;color:var(--ink);font:15px/1.5 Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif}.shell{max-width:980px;margin:auto;padding:20px}.top{display:flex;justify-content:space-between;align-items:center;padding:12px 0 20px}.brand{display:flex;align-items:center}.brand img{display:block;width:min(430px,62vw);height:auto;max-height:92px;object-fit:contain;object-position:left center}.brand small{display:none}.pill{border:1px solid #d6e5df;background:#edf5f1;color:#246b59;border-radius:30px;padding:7px 12px;font-size:11px;font-weight:700}.top{display:none}.hero{height:auto;aspect-ratio:3.15/1;min-height:220px;max-height:360px;border-radius:16px;overflow:hidden;position:relative;background:#e8dfd1;border:1px solid #e4d8c5}.hero>img{width:100%;height:100%;display:block;object-fit:cover;object-position:center}.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(247,241,231,.20),rgba(247,241,231,.08));pointer-events:none}.hero-copy{position:absolute;z-index:1;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:#242321;padding:clamp(12px,2.4vw,28px);background:linear-gradient(90deg,rgba(248,244,237,.10),rgba(248,244,237,.02))}.hero-logo{width:clamp(150px,23vw,250px);max-height:60px;object-fit:contain;margin-bottom:6px;filter:drop-shadow(0 1px 2px rgba(255,255,255,.5))}.eyebrow{font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#8b5a21;font-weight:700}.hero h1{font-family:Georgia,serif;font-weight:400;font-size:clamp(22px,3.2vw,34px);line-height:1.08;letter-spacing:.01em;margin:6px 0;text-transform:uppercase;color:#292521;text-shadow:0 1px 10px rgba(255,255,255,.45)}.hero p{margin:5px 0 0;color:#40382f;font-size:clamp(11px,1.15vw,14px);line-height:1.35;font-weight:500;letter-spacing:.01em;max-width:620px}@media(max-width:700px){.shell{padding:0 12px 12px}.hero{width:calc(100% + 24px);margin:0 -12px;aspect-ratio:2.65/1;min-height:0;height:auto;max-height:none;border-radius:0;border-left:0;border-right:0}.hero-copy{padding:8px 10px}.hero-logo{width:min(125px,35vw);max-height:34px;margin-bottom:3px}.eyebrow{font-size:7px;letter-spacing:.10em}.hero h1{font-size:clamp(14px,4.1vw,19px);line-height:1.12;margin:3px 0;max-width:280px}.hero p{font-size:10px;line-height:1.25;max-width:280px;margin-top:3px}}
-/* Correctifs de présentation mobile et navigation */
-.hero-copy{background:linear-gradient(90deg,rgba(248,244,237,.30),rgba(248,244,237,.18));}
-.hero-logo{mix-blend-mode:multiply;filter:none;background:transparent;}
-.layout{display:grid;grid-template-columns:220px minmax(0,1fr);gap:22px;align-items:start;margin-top:22px;}
-.side{position:sticky;top:16px;padding:18px;background:#fff;border:1px solid var(--line);border-radius:14px;}
-.side>b{display:block;font-size:17px;margin-bottom:12px;}
-.progress{height:5px;border-radius:8px;background:#e8e7e1;overflow:hidden;margin-bottom:14px;}
-.progress i{display:block;height:100%;background:var(--teal);border-radius:8px;}
-.steps{display:flex;flex-direction:column;gap:9px;}
-.step{display:flex;align-items:center;gap:10px;color:#667477;font-size:14px;line-height:1.25;}
-.step .num{display:grid;place-items:center;flex:0 0 25px;width:25px;height:25px;border:1px solid #d9dfdc;border-radius:50%;font-size:12px;font-weight:700;background:#fff;}
-.step.active{color:var(--ink);font-weight:700;}
-.step.active .num,.step.done .num{background:var(--ink);border-color:var(--ink);color:#fff;}
-.panel{min-width:0;background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px;}
-@media(max-width:700px){
- .hero-copy{padding:5px 8px;background:linear-gradient(90deg,rgba(248,244,237,.34),rgba(248,244,237,.22));}
- .hero-logo{width:82px;max-height:24px;margin-bottom:1px;mix-blend-mode:multiply;}
- .eyebrow{font-size:6px;letter-spacing:.08em;}
- .hero h1{font-size:clamp(12px,3.5vw,15px);line-height:1.08;margin:2px 0;max-width:245px;}
- .hero p{font-size:9px;line-height:1.15;max-width:250px;margin-top:2px;}
- .layout{display:block;margin-top:0;}
- .side{position:static;margin:0 -12px 18px;padding:10px 12px;border:0;border-bottom:1px solid var(--line);border-radius:0;background:#fff;}
- .side>b{font-size:15px;margin-bottom:7px;}
- .progress{margin-bottom:8px;height:4px;}
- .steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px 8px;margin:0;}
- .step{gap:5px;font-size:12px;white-space:nowrap;}
- .step .num{flex-basis:21px;width:21px;height:21px;font-size:10px;}
- .side .mini{font-size:11px;margin:8px 0 0;}
- .panel{padding:16px 14px;border-radius:12px;}
-}
-@media(max-width:370px){.step{font-size:11px;gap:3px}.step .num{flex-basis:19px;width:19px;height:19px}}
 </style></head><body><main class="shell"><header class="top"><div class="brand"><img src="assets/logo-ge-consulting.webp" alt="GE Consulting – logo officiel"></div><div class="pill">ÉTUDE PERSONNALISÉE</div></header>
 <section class="hero"><img src="assets/haussmannien.png" alt="Intérieur parisien haussmannien élégant"><div class="hero-copy"><img class="hero-logo" src="assets/logo-ge-consulting.webp" alt="GE Consulting"><div class="eyebrow">Votre confort, notre expertise</div><h1>IMAGINONS VOTRE<br>CLIMATISATION ENSEMBLE…</h1><p>Bienvenue ! Créons ensemble votre projet de climatisation sur mesure.</p></div></section>
 <div class="layout"><aside class="side"><b>Votre projet</b><div class="progress"><i id="bar" style="width:16.6%"></i></div><div class="steps" id="steps"></div><p class="mini">Environ 3 à 5 minutes · Sans engagement</p></aside><section class="panel"><div id="content"></div><div class="actions"><button class="btn secondary" id="back">← Retour</button><button class="btn primary" id="next">Continuer →</button></div></section></div><footer class="footer">GE CONSULTING · Votre projet mérite une étude attentive.</footer></main>
